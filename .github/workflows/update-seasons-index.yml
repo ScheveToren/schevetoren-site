@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# Pages CMS maakt per geüpload bestand een commit. Laat alleen de laatste run doorgaan.
+concurrency:
+  group: update-site-generated-files
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest

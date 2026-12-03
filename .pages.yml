@@ -4,8 +4,32 @@
 # Zie: docs/BESTUUR-CMS.md en de plan-notitie in .cursor/plans/.
 
 media:
-  input: docs/nieuws/berichten/media
-  output: media
+  # De eerste bibliotheek is de standaard voor afbeeldings- en bestandsvelden in nieuws.
+  - name: nieuws-media
+    label: Nieuws (afbeeldingen en PDF's)
+    input: docs/nieuws/berichten/media
+    output: media
+
+  # Standen: Sevilla-exports (HTML/CSS). Uploaden, vervangen en verwijderen kan hier.
+  # Bestandsnamen blijven ongewijzigd, want de exports verwijzen naar elkaar.
+  - name: stand-senioren-2026-2027
+    label: Stand senioren 2026-2027
+    input: docs/2026-2027
+    output: /2026-2027
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
+  - name: stand-senioren-2025-2026
+    label: Stand senioren 2025-2026
+    input: docs/2025-2026
+    output: /2025-2026
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
+  - name: stand-jeugd
+    label: Stand jeugd (alle seizoenen)
+    input: docs/jeugd
+    output: /jeugd
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
 
 content:
   - name: nieuws
@@ -144,3 +168,138 @@ content:
                 - { value: regular, label: Klassiek (intern) }
                 - { value: rapid, label: Rapid (intern) }
                 - { value: event, label: ALV / evenement }
+
+  - name: externe-speeldata
+    label: Externe speeldata en jeugd
+    type: file
+    path: docs/data/calendar-events.json
+    fields:
+      - name: season
+        label: Seizoen
+        type: string
+        required: true
+      - name: range
+        label: Zichtbaar bereik van de kalender
+        type: object
+        fields:
+          - name: start
+            label: Eerste dag
+            type: date
+            options:
+              format: "yyyy-MM-dd"
+          - name: end
+            label: Laatste dag
+            type: date
+            options:
+              format: "yyyy-MM-dd"
+      - name: events
+        label: Evenementen
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: date
+            label: Datum
+            type: date
+            required: true
+            options:
+              format: "yyyy-MM-dd"
+          - name: label
+            label: Omschrijving
+            type: string
+            required: true
+          - name: kind
+            label: Soort
+            type: select
+            options:
+              values:
+                - { value: external, label: Externe competitie (HSB/KNSB) }
+                - { value: youth, label: Jeugd }
+                - { value: regular, label: Klassiek (intern) }
+                - { value: rapid, label: Rapid (intern) }
+                - { value: event, label: ALV / evenement }
+          - name: newsSlug
+            label: Nieuwsbericht (slug, optioneel)
+            type: string
+            description: Slug van een nieuwsbericht; de kalender linkt dan naar dat bericht.
+          - name: url
+            label: Externe link (optioneel)
+            type: string
+
+  - name: rapid-ladder
+    label: Rapid-ladder
+    type: file
+    path: docs/data/rapid-ladder.json
+    fields:
+      - name: season
+        label: Seizoen
+        type: string
+        required: true
+      - name: source
+        label: Bron / toelichting
+        type: text
+      - name: updated
+        label: Laatst bijgewerkt
+        type: date
+        options:
+          format: "yyyy-MM-dd"
+      - name: players
+        label: Spelers (sterkste eerst)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} ({rating})"
+        fields:
+          - name: name
+            label: Naam
+            type: string
+            required: true
+          - name: rating
+            label: Rating
+            type: number
+            required: true
+
+  - name: externe-bronnen
+    label: Externe competitie (bronnen)
+    type: file
+    path: docs/data/externe-sources.json
+    fields:
+      - name: season
+        label: Seizoen
+        type: string
+        required: true
+      - name: teams
+        label: Teams op NetStand
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: id
+            label: ID (uniek, bv. hsb-1)
+            type: string
+            required: true
+          - name: title
+            label: Titel
+            type: string
+            required: true
+          - name: baseUrl
+            label: Basis-URL
+            type: string
+            required: true
+          - name: teamPath
+            label: Teampad (/teams/view/...)
+            type: string
+            required: true
+          - name: divisionPath
+            label: Klassepad (/divisions/view/...)
+            type: string
+            required: true
+          - name: clubNameHints
+            label: Clubnamen in de uitslag
+            type: string
+            list: true
