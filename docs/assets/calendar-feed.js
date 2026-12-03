@@ -1,26 +1,40 @@
-/** Resolve ICS subscribe links from docs/data/calendar-feed.json (CMS can update). */
+/** Resolve ICS subscribe links from docs/data/calendar-feed.json (CMS can update).
+ *  Fallback: afleiden uit docs/data/season.json, met dezelfde bestandsnaam als scripts/generate-calendar-ics.py. */
 (() => {
-  const FALLBACK = "kalender/scheve-toren-2026-2027.ics";
+  async function fetchJsonRelative(relativePath) {
+    const url = new URL(relativePath, window.location.href).href;
+    const response = await fetch(`${url}?_=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(relativePath);
+    return response.json();
+  }
+
+  function icsPathForSeason(season) {
+    const slug = String(season || "").replace(/[^a-zA-Z0-9_-]+/g, "-");
+    return slug ? `kalender/scheve-toren-${slug}.ics` : null;
+  }
 
   async function loadFeed() {
     try {
-      const url = new URL("./data/calendar-feed.json", window.location.href).href;
-      const response = await fetch(`${url}?_=${Date.now()}`, { cache: "no-store" });
-      if (!response.ok) return { icsPath: FALLBACK };
-      return await response.json();
+      return await fetchJsonRelative("./data/calendar-feed.json");
     } catch {
-      return { icsPath: FALLBACK };
+      try {
+        const season = await fetchJsonRelative("./data/season.json");
+        return { icsPath: icsPathForSeason(season.season) };
+      } catch {
+        return { icsPath: null };
+      }
     }
   }
 
   function applyIcsPath(relativePath) {
-    const path = relativePath || FALLBACK;
+    // Zonder pad laten we de statische links in de HTML staan.
+    if (!relativePath) return;
     document.querySelectorAll("[data-ics-link]").forEach(anchor => {
-      anchor.setAttribute("href", `./${path}`);
+      anchor.setAttribute("href", `./${relativePath}`);
     });
     const webcal = document.getElementById("calendarWebcal");
     if (webcal && window.SCHEVETOREN_CONFIG?.getWebcalUrl) {
-      webcal.href = window.SCHEVETOREN_CONFIG.getWebcalUrl(path);
+      webcal.href = window.SCHEVETOREN_CONFIG.getWebcalUrl(relativePath);
     }
   }
 
@@ -29,5 +43,5 @@
     applyIcsPath(feed.icsPath);
   });
 
-  window.ScheveTorenCalendarFeed = { loadFeed, applyIcsPath };
+  window.ScheveTorenCalendarFeed = { loadFeed, applyIcsPath, icsPathForSeason };
 })();

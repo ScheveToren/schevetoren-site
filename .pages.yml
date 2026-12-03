@@ -24,6 +24,14 @@ media:
     output: /2025-2026
     extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
     rename: false
+  # Voor het volgende seizoen: maak de map pas aan via de eerste upload (niet vooraf aanmaken),
+  # anders verschijnt het seizoen op de pagina Seizoenen voordat er standen zijn.
+  - name: stand-senioren-2027-2028
+    label: Stand senioren 2027-2028
+    input: docs/2027-2028
+    output: /2027-2028
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
   - name: stand-jeugd
     label: Stand jeugd (alle seizoenen)
     input: docs/jeugd
@@ -78,6 +86,8 @@ content:
     type: collection
     path: docs/content/pages
     filename: "{primary}.json"
+    # Deze twee hebben een eigen, uitgebreider formulier hieronder.
+    exclude: [jeugd.json, gedragsregels.json]
     view:
       fields: [title]
       primary: title
@@ -262,6 +272,21 @@ content:
             type: number
             required: true
 
+  - name: kalender-abonnement
+    label: Kalender-abonnement (ICS-pad)
+    type: file
+    path: docs/data/calendar-feed.json
+    fields:
+      - name: icsPath
+        label: ICS-bestand (relatief aan docs/)
+        type: string
+        required: true
+        description: Bijvoorbeeld kalender/scheve-toren-2027-2028.ics
+      - name: updatedAt
+        label: Laatst bijgewerkt
+        type: string
+        hidden: true
+
   - name: externe-bronnen
     label: Externe competitie (bronnen)
     type: file
@@ -303,3 +328,203 @@ content:
             label: Clubnamen in de uitslag
             type: string
             list: true
+
+  - name: jeugdpagina
+    label: Jeugdpagina
+    type: file
+    path: docs/content/pages/jeugd.json
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: metaDescription
+        label: Omschrijving (zoekmachines)
+        type: text
+      - name: i18nTitleKey
+        label: Navigatiesleutel
+        type: string
+        hidden: true
+      - name: showBack
+        label: Terugknop tonen
+        type: boolean
+      - name: intro
+        label: Introductie
+        type: object
+        fields:
+          - name: paragraph
+            label: Inleiding
+            type: text
+          - name: schedule
+            label: Speeltijden
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: label
+                label: Groep
+                type: string
+                required: true
+              - name: time
+                label: Tijd (bv. start 18:45)
+                type: string
+          - name: callout
+            label: Opmerking (opmaak met **vet** mag)
+            type: text
+      - name: gpTable
+        label: Grand Prix kalender
+        type: object
+        fields:
+          - name: heading
+            label: Kop
+            type: string
+          - name: columns
+            label: Kolommen (niet wijzigen)
+            type: string
+            list: true
+            hidden: true
+          - name: rows
+            label: Toernooien (één per regel, van boven naar onder)
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{gp} {vereniging}"
+            fields:
+              - name: gp
+                label: GP
+                type: string
+                required: true
+              - name: datum
+                label: Datum (bv. za 16 jan 2027)
+                type: string
+              - name: vereniging
+                label: Vereniging
+                type: string
+              - name: tijden
+                label: Tijden (bv. 9:30 – 18:00)
+                type: string
+              - name: plaats
+                label: Plaats
+                type: string
+          - name: footnoteHtml
+            label: Voetnoot (HTML-links mogelijk)
+            type: text
+      - name: standings
+        label: Uitslagen-links
+        type: object
+        fields:
+          - name: heading
+            label: Kop
+            type: string
+          - name: links
+            label: Links
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{text}"
+            fields:
+              - name: label
+                label: Beschrijving
+                type: string
+              - name: href
+                label: Link
+                type: string
+              - name: text
+                label: Linktekst
+                type: string
+
+  - name: gedragsregels
+    label: Gedragsregels
+    type: file
+    path: docs/content/pages/gedragsregels.json
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: metaDescription
+        label: Omschrijving (zoekmachines)
+        type: text
+      - name: showBack
+        label: Terugknop tonen
+        type: boolean
+      - name: badge
+        label: Label boven de tekst (optioneel)
+        type: string
+      - name: introParagraphs
+        label: Inleiding (alinea's)
+        type: text
+        list: true
+      - name: sections
+        label: Onderdelen
+        type: block
+        list: true
+        blockKey: type
+        blocks:
+          - name: paragraph
+            label: Alinea
+            fields:
+              - name: heading
+                label: Kop (optioneel)
+                type: string
+              - name: text
+                label: Tekst
+                type: text
+          - name: paragraphs
+            label: Meerdere alinea's
+            fields:
+              - name: heading
+                label: Kop (optioneel)
+                type: string
+              - name: texts
+                label: Alinea's
+                type: text
+                list: true
+          - name: ordered_list
+            label: Genummerde lijst
+            fields:
+              - name: heading
+                label: Kop (optioneel)
+                type: string
+              - name: items
+                label: Items
+                type: text
+                list: true
+          - name: unordered_list
+            label: Opsomming
+            fields:
+              - name: heading
+                label: Kop (optioneel)
+                type: string
+              - name: items
+                label: Items
+                type: text
+                list: true
+          - name: definitions
+            label: Definities
+            fields:
+              - name: heading
+                label: Kop (optioneel)
+                type: string
+              - name: items
+                label: Begrippen
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{term}"
+                fields:
+                  - name: term
+                    label: Begrip
+                    type: string
+                    required: true
+                  - name: text
+                    label: Uitleg
+                    type: text
+                  - name: html
+                    label: Uitleg met opmaak (HTML, gaat voor Uitleg)
+                    type: text

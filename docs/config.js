@@ -14,7 +14,6 @@ window.SCHEVETOREN_CONFIG = {
   /** Primary request timeout before trying fallback (ms). */
   API_TIMEOUT_MS: 3000,
   SITE_NAME: "De Scheve Toren",
-  SEASON_LABEL: "2026-2027",
   CLUB_TIMEZONE: "Europe/Amsterdam",
   DEFAULT_EVENT_START: "20:00",
   DEFAULT_EVENT_END: "23:00",
@@ -30,7 +29,7 @@ window.SCHEVETOREN_CONFIG = {
     const base = this.getSiteBasePath();
     return `${window.location.origin}${base}/auth/callback.html`;
   },
-  getWebcalUrl(relativeIcsPath = "kalender/scheve-toren-2026-2027.ics") {
+  getWebcalUrl(relativeIcsPath) {
     const ics = new URL(relativeIcsPath, window.location.href);
     return `webcal://${ics.host}${ics.pathname}`;
   },
