@@ -228,6 +228,10 @@ WRITERS = {
     "contact.json": ("contact.html", write_contact),
     "jeugd.json": ("jeugd.html", write_jeugd),
     "gedragsregels.json": ("gedragsregels.html", write_gedragsregels),
+    # Generieke tekstpagina's (paragraph/labeled/link-blokken), te bewerken via Pages CMS.
+    "bestuur.json": ("bestuur.html", write_contact),
+    "ereleden.json": ("ereleden.html", write_contact),
+    "documenten.json": ("documenten.html", write_contact),
 }
 
 
@@ -243,7 +247,8 @@ def main():
         data = json.loads(path.read_text(encoding="utf-8"))
         html_out = writer(data)
         out_path = DOCS / out_name
-        if out_path.read_text(encoding="utf-8") != html_out:
+        old = out_path.read_text(encoding="utf-8") if out_path.exists() else None
+        if old != html_out:
             out_path.write_text(html_out, encoding="utf-8")
             print("Updated", out_path.relative_to(ROOT))
         else:

@@ -1,0 +1,14 @@
+{
+  "title": "Bestuur",
+  "metaDescription": "Het bestuur van Schaakvereniging De Scheve Toren.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Het bestuur van De Scheve Toren."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bestuursgegevens nog toe te voegen door het bestuur."
+    }
+  ]
+}
