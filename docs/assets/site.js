@@ -49,7 +49,6 @@
         ${link("jeugd.html", "nav.youth")}
         ${link("kalender.html", "nav.calendar")}
         ${link("nieuws.html", "nav.news")}
-        ${link("attendance.html", "nav.attendance")}
         ${link("contact.html", "nav.contact")}
         <div class="lang-toggle" role="group" aria-label="Language">
           <button type="button" data-lang="nl">NL</button>
