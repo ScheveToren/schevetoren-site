@@ -25,6 +25,14 @@ def fold_line(line, limit=73):
     return "\r\n".join(parts)
 
 
+def normalize_event(event):
+    """Accept both {date, label, kind} objects (Pages CMS) and legacy [date, label, kind] rows."""
+    if isinstance(event, dict):
+        return event["date"], event.get("label", ""), event.get("kind", "regular")
+    date_str, label, kind = event
+    return date_str, label, kind
+
+
 def dt_local(date_str, time_str):
     return datetime.strptime(f"{date_str} {time_str}", "%Y-%m-%d %H:%M")
 
@@ -44,7 +52,7 @@ def build_ics(data):
         f"X-WR-CALNAME:De Scheve Toren {season}",
         f"X-WR-TIMEZONE:{tz}",
     ]
-    for date_str, label, kind in data.get("events", []):
+    for date_str, label, kind in (normalize_event(e) for e in data.get("events", [])):
         dt_start = dt_local(date_str, start).strftime("%Y%m%dT%H%M%S")
         dt_end = dt_local(date_str, end).strftime("%Y%m%dT%H%M%S")
         uid = f"{date_str}-{kind}@schevetoren"

@@ -94,3 +94,53 @@ content:
           - name: href
             label: Link (URL of pagina)
             type: string
+
+  - name: speelkalender
+    label: Speelkalender
+    type: file
+    path: docs/data/season.json
+    fields:
+      - name: season
+        label: Seizoen
+        type: string
+        required: true
+      - name: timezone
+        type: string
+        hidden: true
+      - name: location
+        label: Locatie
+        type: text
+      - name: default_start
+        label: Begintijd (standaard, HH:MM)
+        type: string
+        default: "20:00"
+      - name: default_end
+        label: Eindtijd (standaard, HH:MM)
+        type: string
+        default: "23:00"
+      - name: events
+        label: Evenementen
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: date
+            label: Datum
+            type: date
+            required: true
+            options:
+              format: "yyyy-MM-dd"
+          - name: label
+            label: Omschrijving
+            type: string
+            required: true
+          - name: kind
+            label: Soort
+            type: select
+            options:
+              values:
+                - { value: regular, label: Klassiek (intern) }
+                - { value: rapid, label: Rapid (intern) }
+                - { value: event, label: ALV / evenement }
