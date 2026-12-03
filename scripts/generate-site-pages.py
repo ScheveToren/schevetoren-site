@@ -259,7 +259,9 @@ def main():
         out_path = DOCS / out_name
         old = out_path.read_text(encoding="utf-8") if out_path.exists() else None
         if old != html_out:
-            out_path.write_text(html_out, encoding="utf-8")
+            # Altijd LF, ook op Windows; anders krijg je CRLF-diffs.
+            with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(html_out)
             print("Updated", out_path.relative_to(ROOT))
         else:
             print("No change:", out_path.relative_to(ROOT))
