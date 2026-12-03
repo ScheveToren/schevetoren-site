@@ -1,46 +1,161 @@
 {
   "season": "2026-2027",
-  "range": { "start": "2026-08-01", "end": "2027-06-30" },
+  "range": {
+    "start": "2026-08-01",
+    "end": "2027-06-30"
+  },
   "events": [
-    ["2026-09-15", "HSB: ST1 uit @ Voorburg 2", "external"],
-    ["2026-09-23", "HSB: ST2 uit @ Haeghe Ooievaar 2", "external"],
-    ["2026-10-03", "KNSB 6H: ST1 uit @ Onesimus 1", "external"],
-    ["2026-10-09", "HSB: ST1 thuis vs RSC-Belgisch Park 1", "external"],
-    ["2026-10-11", "Jeugd GP1 — Botwinnik (Zoetermeer)", "youth"],
-    ["2026-10-16", "HSB: ST2 thuis vs DSC 6", "external"],
+    {
+      "date": "2026-09-15",
+      "label": "HSB: ST1 uit @ Voorburg 2",
+      "kind": "external"
+    },
+    {
+      "date": "2026-09-23",
+      "label": "HSB: ST2 uit @ Haeghe Ooievaar 2",
+      "kind": "external"
+    },
+    {
+      "date": "2026-10-03",
+      "label": "KNSB 6H: ST1 uit @ Onesimus 1",
+      "kind": "external"
+    },
+    {
+      "date": "2026-10-09",
+      "label": "HSB: ST1 thuis vs RSC-Belgisch Park 1",
+      "kind": "external"
+    },
+    {
+      "date": "2026-10-11",
+      "label": "Jeugd GP1 — Botwinnik (Zoetermeer)",
+      "kind": "youth"
+    },
+    {
+      "date": "2026-10-16",
+      "label": "HSB: ST2 thuis vs DSC 6",
+      "kind": "external"
+    },
     {
       "date": "2026-10-25",
       "label": "Open NK snelschaken jeugd (Gorinchem)",
       "kind": "youth",
       "newsSlug": "jeugdtoernooien-oktober-november-2026"
     },
-    ["2026-10-30", "HSB: ST2 uit @ DCSV", "external"],
-    ["2026-10-31", "KNSB 6H: ST1 thuis vs Kasteel Lekstroom 2", "external"],
-    ["2026-11-07", "Jeugd GP2 — SHTV (Den Haag)", "youth"],
-    ["2026-11-19", "HSB: ST1 uit @ SHTV 2", "external"],
-    ["2026-11-21", "KNSB 6H: ST1 uit @ Kennemer Combinatie 5", "external"],
+    {
+      "date": "2026-10-30",
+      "label": "HSB: ST2 uit @ DCSV",
+      "kind": "external"
+    },
+    {
+      "date": "2026-10-31",
+      "label": "KNSB 6H: ST1 thuis vs Kasteel Lekstroom 2",
+      "kind": "external"
+    },
+    {
+      "date": "2026-11-07",
+      "label": "Jeugd GP2 — SHTV (Den Haag)",
+      "kind": "youth"
+    },
+    {
+      "date": "2026-11-19",
+      "label": "HSB: ST1 uit @ SHTV 2",
+      "kind": "external"
+    },
+    {
+      "date": "2026-11-21",
+      "label": "KNSB 6H: ST1 uit @ Kennemer Combinatie 5",
+      "kind": "external"
+    },
     {
       "date": "2026-11-28",
       "label": "Dekker Tweetallen familietoernooi (Spijkenisse)",
       "kind": "youth",
       "newsSlug": "jeugdtoernooien-oktober-november-2026"
     },
-    ["2026-11-29", "Jeugd GP3 — Promotie (Zoetermeer)", "youth"],
-    ["2026-12-11", "HSB: ST1 thuis vs DD 3", "external"],
-    ["2026-12-12", "KNSB 6H: ST1 thuis vs Overschie", "external"],
-    ["2026-12-18", "HSB: ST2 thuis vs Wassenaar", "external"],
-    ["2027-01-09", "KNSB 6H: ST1 uit @ Voorburg 1", "external"],
-    ["2027-01-16", "Jeugd GP4 — De Scheve Toren (Pijnacker)", "youth"],
-    ["2027-02-10", "HSB: ST1 uit @ DSC 3 (jeugd)", "external"],
-    ["2027-02-18", "HSB: ST2 uit @ DSC 8", "external"],
-    ["2027-02-20", "Jeugd GP5 — Schaakmat (Naaldwijk)", "youth"],
-    ["2027-03-12", "HSB: ST2 thuis vs HSV", "external"],
-    ["2027-03-13", "KNSB 6H: ST1 uit @ HWP Haarlem 5", "external"],
-    ["2027-03-19", "HSB: ST1 thuis vs Botwinnik 2", "external"],
-    ["2027-03-20", "Jeugd GP6 — Haeghe Ooievaar (Den Haag)", "youth"],
-    ["2027-04-03", "KNSB 6H: ST1 thuis vs Sliedrecht 4", "external"],
-    ["2027-04-24", "Jeugd GP7 — Lierse (De Lier)", "youth"],
-    ["2027-05-23", "Jeugd GP8 — DSC (Delft)", "youth"],
-    ["2027-06-12", "Jeugd GP9 — Rijswijk", "youth"]
+    {
+      "date": "2026-11-29",
+      "label": "Jeugd GP3 — Promotie (Zoetermeer)",
+      "kind": "youth"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "HSB: ST1 thuis vs DD 3",
+      "kind": "external"
+    },
+    {
+      "date": "2026-12-12",
+      "label": "KNSB 6H: ST1 thuis vs Overschie",
+      "kind": "external"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "HSB: ST2 thuis vs Wassenaar",
+      "kind": "external"
+    },
+    {
+      "date": "2027-01-09",
+      "label": "KNSB 6H: ST1 uit @ Voorburg 1",
+      "kind": "external"
+    },
+    {
+      "date": "2027-01-16",
+      "label": "Jeugd GP4 — De Scheve Toren (Pijnacker)",
+      "kind": "youth"
+    },
+    {
+      "date": "2027-02-10",
+      "label": "HSB: ST1 uit @ DSC 3 (jeugd)",
+      "kind": "external"
+    },
+    {
+      "date": "2027-02-18",
+      "label": "HSB: ST2 uit @ DSC 8",
+      "kind": "external"
+    },
+    {
+      "date": "2027-02-20",
+      "label": "Jeugd GP5 — Schaakmat (Naaldwijk)",
+      "kind": "youth"
+    },
+    {
+      "date": "2027-03-12",
+      "label": "HSB: ST2 thuis vs HSV",
+      "kind": "external"
+    },
+    {
+      "date": "2027-03-13",
+      "label": "KNSB 6H: ST1 uit @ HWP Haarlem 5",
+      "kind": "external"
+    },
+    {
+      "date": "2027-03-19",
+      "label": "HSB: ST1 thuis vs Botwinnik 2",
+      "kind": "external"
+    },
+    {
+      "date": "2027-03-20",
+      "label": "Jeugd GP6 — Haeghe Ooievaar (Den Haag)",
+      "kind": "youth"
+    },
+    {
+      "date": "2027-04-03",
+      "label": "KNSB 6H: ST1 thuis vs Sliedrecht 4",
+      "kind": "external"
+    },
+    {
+      "date": "2027-04-24",
+      "label": "Jeugd GP7 — Lierse (De Lier)",
+      "kind": "youth"
+    },
+    {
+      "date": "2027-05-23",
+      "label": "Jeugd GP8 — DSC (Delft)",
+      "kind": "youth"
+    },
+    {
+      "date": "2027-06-12",
+      "label": "Jeugd GP9 — Rijswijk",
+      "kind": "youth"
+    }
   ]
 }
