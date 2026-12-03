@@ -103,6 +103,10 @@ content:
         label: Navigatiesleutel
         type: string
         description: Technisch; alleen aanpassen als je weet wat dit doet.
+      - name: formUrl
+        label: Link naar contactformulier (optioneel, Google Form)
+        type: string
+        description: Plak hier de verzendlink van het Google Form. Laat leeg om geen knop te tonen.
       - name: blocks
         label: Blokken
         type: object

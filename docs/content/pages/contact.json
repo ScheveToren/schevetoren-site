@@ -2,6 +2,7 @@
   "title": "Contact",
   "metaDescription": "Contact en route naar Schaakvereniging De Scheve Toren.",
   "i18nTitleKey": "nav.contact",
+  "formUrl": "https://forms.gle/FVeBHBDBBR2J5VwU8",
   "blocks": [
     {
       "type": "paragraph",

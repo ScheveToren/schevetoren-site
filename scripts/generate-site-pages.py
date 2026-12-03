@@ -40,6 +40,12 @@ def write_contact(data):
     i18n = data.get("i18nTitleKey", "")
     h1 = f'<h1 data-i18n="{esc(i18n)}">{esc(title)}</h1>' if i18n else f"<h1>{esc(title)}</h1>"
     body = render_blocks(data.get("blocks"))
+    form_url = (data.get("formUrl") or "").strip()
+    form_html = (
+        f'\n    <p><a class="button" href="{esc(form_url)}" target="_blank" rel="noopener">Stuur ons een bericht</a></p>'
+        if form_url.startswith("https://")
+        else ""
+    )
     return f"""<!doctype html>
 <!-- Generated from docs/content/pages/contact.json — do not edit by hand -->
 <html lang="nl">
@@ -55,7 +61,7 @@ def write_contact(data):
 <main class="page-shell">
   <header class="topbar"><div><p class="eyebrow">De Scheve Toren</p>{h1}</div></header>
   <section class="panel intro-panel">
-{body}
+{body}{form_html}
   </section>
 </main>
 <div id="site-footer"></div>
@@ -253,7 +259,9 @@ def main():
         out_path = DOCS / out_name
         old = out_path.read_text(encoding="utf-8") if out_path.exists() else None
         if old != html_out:
-            out_path.write_text(html_out, encoding="utf-8")
+            # Altijd LF, ook op Windows; anders krijg je CRLF-diffs.
+            with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(html_out)
             print("Updated", out_path.relative_to(ROOT))
         else:
             print("No change:", out_path.relative_to(ROOT))
