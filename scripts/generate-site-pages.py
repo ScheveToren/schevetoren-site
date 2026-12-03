@@ -83,8 +83,12 @@ def write_jeugd(data):
     cols = gp.get("columns") or []
     head = "".join(f"<th>{esc(c)}</th>" for c in cols)
     rows = gp.get("rows") or []
+    def row_cells(row):
+        # Rijen zijn objecten (Pages CMS), met dezelfde volgorde als de kolommen, of legacy lijsten.
+        return row.values() if isinstance(row, dict) else row
+
     tbody = "\n".join(
-        "        <tr>" + "".join(f"<td>{esc(cell)}</td>" for cell in row) + "</tr>" for row in rows
+        "        <tr>" + "".join(f"<td>{esc(cell)}</td>" for cell in row_cells(row)) + "</tr>" for row in rows
     )
     foot = gp.get("footnoteHtml", "")
 
