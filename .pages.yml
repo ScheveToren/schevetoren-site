@@ -49,7 +49,7 @@ content:
         label: Bericht
         type: rich-text
 
-  - name: pagina's
+  - name: paginas
     label: Pagina's
     type: collection
     path: docs/content/pages
@@ -80,7 +80,8 @@ content:
           - name: type
             label: Soort blok
             type: select
-            options: [paragraph, labeled, link]
+            options:
+              values: [paragraph, labeled, link]
           - name: text
             label: Tekst
             type: text
