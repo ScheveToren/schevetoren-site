@@ -24,14 +24,6 @@ media:
     output: /2025-2026
     extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
     rename: false
-  # Voor het volgende seizoen: maak de map pas aan via de eerste upload (niet vooraf aanmaken),
-  # anders verschijnt het seizoen op de pagina Seizoenen voordat er standen zijn.
-  - name: stand-senioren-2027-2028
-    label: Stand senioren 2027-2028
-    input: docs/2027-2028
-    output: /2027-2028
-    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
-    rename: false
   - name: stand-jeugd
     label: Stand jeugd (alle seizoenen)
     input: docs/jeugd
