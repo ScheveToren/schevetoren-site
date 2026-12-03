@@ -5,190 +5,190 @@
   "default_end": "23:00",
   "location": "Het Denksporthuis, Thorbeckelaan 82A, Pijnacker",
   "events": [
-    [
-      "2026-08-28",
-      "ALV",
-      "event"
-    ],
-    [
-      "2026-09-04",
-      "Speeldag 1",
-      "regular"
-    ],
-    [
-      "2026-09-11",
-      "Speeldag 2",
-      "regular"
-    ],
-    [
-      "2026-09-18",
-      "Speeldag 3",
-      "regular"
-    ],
-    [
-      "2026-09-25",
-      "Speeldag 4",
-      "regular"
-    ],
-    [
-      "2026-10-02",
-      "Speeldag 5",
-      "regular"
-    ],
-    [
-      "2026-10-09",
-      "Speeldag 6",
-      "regular"
-    ],
-    [
-      "2026-10-16",
-      "Rapid 1",
-      "rapid"
-    ],
-    [
-      "2026-10-30",
-      "Speeldag 7",
-      "regular"
-    ],
-    [
-      "2026-11-06",
-      "Speeldag 8",
-      "regular"
-    ],
-    [
-      "2026-11-13",
-      "Schaak-Off",
-      "regular"
-    ],
-    [
-      "2026-11-20",
-      "Speeldag 9",
-      "regular"
-    ],
-    [
-      "2026-11-27",
-      "Speeldag 10",
-      "regular"
-    ],
-    [
-      "2026-12-04",
-      "Speeldag 11",
-      "regular"
-    ],
-    [
-      "2026-12-11",
-      "Rapid 2",
-      "rapid"
-    ],
-    [
-      "2026-12-18",
-      "Rapid 3 / Kerstschaak",
-      "rapid"
-    ],
-    [
-      "2027-01-08",
-      "Speeldag 12",
-      "regular"
-    ],
-    [
-      "2027-01-15",
-      "Speeldag 13",
-      "regular"
-    ],
-    [
-      "2027-01-22",
-      "Speeldag 14",
-      "regular"
-    ],
-    [
-      "2027-01-29",
-      "Speeldag 15",
-      "regular"
-    ],
-    [
-      "2027-02-05",
-      "Speeldag 16",
-      "regular"
-    ],
-    [
-      "2027-02-12",
-      "Speeldag 17",
-      "regular"
-    ],
-    [
-      "2027-02-19",
-      "Speeldag 18",
-      "regular"
-    ],
-    [
-      "2027-03-05",
-      "Speeldag 19",
-      "regular"
-    ],
-    [
-      "2027-03-12",
-      "Rapid 4",
-      "rapid"
-    ],
-    [
-      "2027-03-19",
-      "Rapid 5",
-      "rapid"
-    ],
-    [
-      "2027-04-02",
-      "Speeldag 20",
-      "regular"
-    ],
-    [
-      "2027-04-09",
-      "Speeldag 21",
-      "regular"
-    ],
-    [
-      "2027-04-16",
-      "Speeldag 22",
-      "regular"
-    ],
-    [
-      "2027-04-23",
-      "Speeldag 23",
-      "regular"
-    ],
-    [
-      "2027-05-14",
-      "Speeldag 24",
-      "regular"
-    ],
-    [
-      "2027-05-21",
-      "Speeldag 25",
-      "regular"
-    ],
-    [
-      "2027-05-28",
-      "Speeldag 26",
-      "regular"
-    ],
-    [
-      "2027-06-04",
-      "Speeldag 27",
-      "regular"
-    ],
-    [
-      "2027-06-11",
-      "Speeldag 28",
-      "regular"
-    ],
-    [
-      "2027-06-18",
-      "Speeldag 29",
-      "regular"
-    ],
-    [
-      "2027-06-25",
-      "Speeldag 30",
-      "regular"
-    ]
+    {
+      "date": "2026-08-28",
+      "label": "ALV",
+      "kind": "event"
+    },
+    {
+      "date": "2026-09-04",
+      "label": "Speeldag 1",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-09-11",
+      "label": "Speeldag 2",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-09-18",
+      "label": "Speeldag 3",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-09-25",
+      "label": "Speeldag 4",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-10-02",
+      "label": "Speeldag 5",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-10-09",
+      "label": "Speeldag 6",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-10-16",
+      "label": "Rapid 1",
+      "kind": "rapid"
+    },
+    {
+      "date": "2026-10-30",
+      "label": "Speeldag 7",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-11-06",
+      "label": "Speeldag 8",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-11-13",
+      "label": "Schaak-Off",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "Speeldag 9",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "Speeldag 10",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Speeldag 11",
+      "kind": "regular"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Rapid 2",
+      "kind": "rapid"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Rapid 3 / Kerstschaak",
+      "kind": "rapid"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "Speeldag 12",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "Speeldag 13",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Speeldag 14",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-01-29",
+      "label": "Speeldag 15",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-02-05",
+      "label": "Speeldag 16",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-02-12",
+      "label": "Speeldag 17",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-02-19",
+      "label": "Speeldag 18",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-03-05",
+      "label": "Speeldag 19",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-03-12",
+      "label": "Rapid 4",
+      "kind": "rapid"
+    },
+    {
+      "date": "2027-03-19",
+      "label": "Rapid 5",
+      "kind": "rapid"
+    },
+    {
+      "date": "2027-04-02",
+      "label": "Speeldag 20",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-04-09",
+      "label": "Speeldag 21",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-04-16",
+      "label": "Speeldag 22",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-04-23",
+      "label": "Speeldag 23",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-05-14",
+      "label": "Speeldag 24",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-05-21",
+      "label": "Speeldag 25",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-05-28",
+      "label": "Speeldag 26",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-06-04",
+      "label": "Speeldag 27",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-06-11",
+      "label": "Speeldag 28",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-06-18",
+      "label": "Speeldag 29",
+      "kind": "regular"
+    },
+    {
+      "date": "2027-06-25",
+      "label": "Speeldag 30",
+      "kind": "regular"
+    }
   ]
 }

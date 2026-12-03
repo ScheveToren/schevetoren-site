@@ -96,7 +96,9 @@
       fetchJson("./data/season.json"),
       fetchJson("./data/calendar-events.json").catch(() => ({ events: [], range: DEFAULT_RANGE }))
     ]);
-    const internal = (season.events || []).map(tupleToEvent);
+    const internal = (season.events || []).map(item =>
+      Array.isArray(item) ? tupleToEvent(item) : { ...objectToEvent(item), kind: item.kind || "regular" }
+    );
     const additional = (extra.events || []).map(item =>
       Array.isArray(item) ? tupleToEvent(item) : objectToEvent(item)
     );

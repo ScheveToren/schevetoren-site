@@ -72,8 +72,9 @@
   function rapidDatesFromSeason(season) {
     const events = Array.isArray(season?.events) ? season.events : [];
     return events
-      .filter((row) => Array.isArray(row) && row[2] === "rapid" && row[0])
-      .map((row) => ({ date: row[0], label: row[1] || row[0] }))
+      .map((row) => (Array.isArray(row) ? { date: row[0], label: row[1], kind: row[2] } : row))
+      .filter((ev) => ev && ev.kind === "rapid" && ev.date)
+      .map((ev) => ({ date: ev.date, label: ev.label || ev.date }))
       .sort((a, b) => a.date.localeCompare(b.date));
   }
 
