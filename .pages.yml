@@ -1,0 +1,95 @@
+# Pages CMS-configuratie voor de statische clubsite.
+# Redacteurs bewerken nieuws en pagina's via app.pagescms.org.
+# Elke opslag is een commit op main; de GitHub Action bouwt daarna de site opnieuw.
+# Zie: docs/BESTUUR-CMS.md en de plan-notitie in .cursor/plans/.
+
+media:
+  input: docs/nieuws/berichten/media
+  output: media
+
+content:
+  - name: nieuws
+    label: Nieuws
+    type: collection
+    path: docs/nieuws/berichten
+    view:
+      fields: [title, date, draft]
+      primary: slug
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: slug
+        label: Slug (uniek, in de URL)
+        type: string
+        required: true
+      - name: excerpt
+        label: Samenvatting (overzicht)
+        type: text
+      - name: date
+        label: Datum
+        type: date
+        required: true
+      - name: author
+        label: Auteur
+        type: string
+        default: Bestuur
+      - name: draft
+        label: Concept (niet publiceren)
+        type: boolean
+        default: true
+      - name: cover
+        label: Omslagfoto
+        type: image
+      - name: pdf
+        label: PDF-bijlage (optioneel)
+        type: file
+      - name: body
+        label: Bericht
+        type: rich-text
+
+  - name: pagina's
+    label: Pagina's
+    type: collection
+    path: docs/content/pages
+    filename: "{primary}.json"
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: metaDescription
+        label: Omschrijving (zoekmachines)
+        type: text
+      - name: i18nTitleKey
+        label: Navigatiesleutel
+        type: string
+        description: Technisch; alleen aanpassen als je weet wat dit doet.
+      - name: blocks
+        label: Blokken
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{type}"
+        fields:
+          - name: type
+            label: Soort blok
+            type: select
+            options: [paragraph, labeled, link]
+          - name: text
+            label: Tekst
+            type: text
+          - name: label
+            label: Label
+            type: string
+          - name: html
+            label: HTML (alleen bij labeled-blokken)
+            type: text
+          - name: href
+            label: Link (URL of pagina)
+            type: string
