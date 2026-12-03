@@ -4,8 +4,32 @@
 # Zie: docs/BESTUUR-CMS.md en de plan-notitie in .cursor/plans/.
 
 media:
-  input: docs/nieuws/berichten/media
-  output: media
+  # De eerste bibliotheek is de standaard voor afbeeldings- en bestandsvelden in nieuws.
+  - name: nieuws-media
+    label: Nieuws (afbeeldingen en PDF's)
+    input: docs/nieuws/berichten/media
+    output: media
+
+  # Standen: Sevilla-exports (HTML/CSS). Uploaden, vervangen en verwijderen kan hier.
+  # Bestandsnamen blijven ongewijzigd, want de exports verwijzen naar elkaar.
+  - name: stand-senioren-2026-2027
+    label: Stand senioren 2026-2027
+    input: docs/2026-2027
+    output: /2026-2027
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
+  - name: stand-senioren-2025-2026
+    label: Stand senioren 2025-2026
+    input: docs/2025-2026
+    output: /2025-2026
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
+  - name: stand-jeugd
+    label: Stand jeugd (alle seizoenen)
+    input: docs/jeugd
+    output: /jeugd
+    extensions: [html, htm, css, js, json, png, gif, jpg, jpeg]
+    rename: false
 
 content:
   - name: nieuws
