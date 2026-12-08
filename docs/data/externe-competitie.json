@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-07T19:06:22Z",
+  "updatedAt": "2026-12-08T18:11:40Z",
   "source": "netstand",
   "teams": [
     {
@@ -83,37 +83,37 @@
       "standings": [
         {
           "rank": 1,
+          "team": "Promotie 2",
+          "mp": "6",
+          "bp": "18.5",
+          "isUs": false
+        },
+        {
+          "rank": 2,
           "team": "RSC-Belgisch Park 1",
           "mp": "6",
           "bp": "16",
           "isUs": false
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "Botwinnik 2",
           "mp": "4",
           "bp": "14.5",
           "isUs": false
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "Scheve Toren 1",
           "mp": "4",
           "bp": "14",
           "isUs": true
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "DSC 3 (jeugd)",
           "mp": "4",
           "bp": "13.5",
-          "isUs": false
-        },
-        {
-          "rank": 5,
-          "team": "Promotie 2",
-          "mp": "4",
-          "bp": "12.5",
           "isUs": false
         },
         {
@@ -125,16 +125,16 @@
         },
         {
           "rank": 7,
-          "team": "Voorburg 2",
+          "team": "SHTV 2",
           "mp": "0",
-          "bp": "8",
+          "bp": "9.5",
           "isUs": false
         },
         {
           "rank": 8,
-          "team": "SHTV 2",
+          "team": "Voorburg 2",
           "mp": "0",
-          "bp": "7.5",
+          "bp": "8",
           "isUs": false
         }
       ]
@@ -226,16 +226,16 @@
         },
         {
           "rank": 2,
-          "team": "HSV",
-          "mp": "4",
-          "bp": "16",
+          "team": "DCSV",
+          "mp": "6",
+          "bp": "17",
           "isUs": false
         },
         {
           "rank": 3,
-          "team": "DCSV",
+          "team": "HSV",
           "mp": "4",
-          "bp": "12.5",
+          "bp": "16",
           "isUs": false
         },
         {
@@ -247,23 +247,23 @@
         },
         {
           "rank": 5,
+          "team": "Promotie 4",
+          "mp": "2",
+          "bp": "13",
+          "isUs": false
+        },
+        {
+          "rank": 6,
           "team": "Scheve Toren 2",
           "mp": "2",
           "bp": "11.5",
           "isUs": true
         },
         {
-          "rank": 6,
+          "rank": 7,
           "team": "Haeghe Ooievaar 2",
           "mp": "2",
           "bp": "10.5",
-          "isUs": false
-        },
-        {
-          "rank": 7,
-          "team": "Promotie 4",
-          "mp": "2",
-          "bp": "9.5",
           "isUs": false
         },
         {
