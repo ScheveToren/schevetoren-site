@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-09T20:45:02Z",
+  "updatedAt": "2026-12-10T22:30:08Z",
   "source": "netstand",
   "teams": [
     {
@@ -220,8 +220,8 @@
         {
           "rank": 1,
           "team": "DSC 6",
-          "mp": "6",
-          "bp": "19.5",
+          "mp": "8",
+          "bp": "25.5",
           "isUs": false
         },
         {
@@ -254,17 +254,17 @@
         },
         {
           "rank": 6,
+          "team": "Haeghe Ooievaar 2",
+          "mp": "2",
+          "bp": "12.5",
+          "isUs": false
+        },
+        {
+          "rank": 7,
           "team": "Scheve Toren 2",
           "mp": "2",
           "bp": "11.5",
           "isUs": true
-        },
-        {
-          "rank": 7,
-          "team": "Haeghe Ooievaar 2",
-          "mp": "2",
-          "bp": "10.5",
-          "isUs": false
         },
         {
           "rank": 8,
