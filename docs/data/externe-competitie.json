@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-10T22:30:08Z",
+  "updatedAt": "2026-12-11T23:19:51Z",
   "source": "netstand",
   "teams": [
     {
@@ -235,7 +235,7 @@
           "rank": 3,
           "team": "HSV",
           "mp": "4",
-          "bp": "16",
+          "bp": "19.5",
           "isUs": false
         },
         {
@@ -261,17 +261,17 @@
         },
         {
           "rank": 7,
+          "team": "DSC 8",
+          "mp": "2",
+          "bp": "12",
+          "isUs": false
+        },
+        {
+          "rank": 8,
           "team": "Scheve Toren 2",
           "mp": "2",
           "bp": "11.5",
           "isUs": true
-        },
-        {
-          "rank": 8,
-          "team": "DSC 8",
-          "mp": "0",
-          "bp": "7.5",
-          "isUs": false
         }
       ]
     },
