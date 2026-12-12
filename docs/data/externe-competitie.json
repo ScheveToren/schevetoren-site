@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-11T23:19:51Z",
+  "updatedAt": "2026-12-12T21:59:59Z",
   "source": "netstand",
   "teams": [
     {
@@ -45,7 +45,7 @@
           "dateIso": "2026-12-11",
           "home": "Scheve Toren 1",
           "away": "DD 3",
-          "score": "?",
+          "score": "7 – 1",
           "homeIsUs": true,
           "awayIsUs": false
         },
@@ -83,31 +83,31 @@
       "standings": [
         {
           "rank": 1,
+          "team": "Scheve Toren 1",
+          "mp": "6",
+          "bp": "21",
+          "isUs": true
+        },
+        {
+          "rank": 2,
           "team": "Promotie 2",
           "mp": "6",
           "bp": "18.5",
           "isUs": false
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "RSC-Belgisch Park 1",
           "mp": "6",
           "bp": "16",
           "isUs": false
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "Botwinnik 2",
           "mp": "4",
           "bp": "14.5",
           "isUs": false
-        },
-        {
-          "rank": 4,
-          "team": "Scheve Toren 1",
-          "mp": "4",
-          "bp": "14",
-          "isUs": true
         },
         {
           "rank": 5,
@@ -120,7 +120,7 @@
           "rank": 6,
           "team": "DD 3",
           "mp": "2",
-          "bp": "10",
+          "bp": "11",
           "isUs": false
         },
         {
@@ -317,7 +317,7 @@
           "dateIso": "2026-12-12",
           "home": "De Scheve Toren 1",
           "away": "Overschie 2",
-          "score": "?",
+          "score": "2 – 6",
           "homeIsUs": true,
           "awayIsUs": false
         },
@@ -356,57 +356,57 @@
         {
           "rank": 1,
           "team": "Overschie 2",
-          "mp": "6",
-          "bp": "15.5",
+          "mp": "8",
+          "bp": "21.5",
           "isUs": false
         },
         {
           "rank": 2,
           "team": "De Scheve Toren 1",
           "mp": "6",
-          "bp": "15.5",
+          "bp": "17.5",
           "isUs": true
         },
         {
           "rank": 3,
-          "team": "Voorburg 1",
-          "mp": "4",
-          "bp": "15.5",
+          "team": "Onesimus 1",
+          "mp": "5",
+          "bp": "17",
           "isUs": false
         },
         {
           "rank": 4,
-          "team": "Onesimus 1",
+          "team": "Voorburg 1",
           "mp": "4",
-          "bp": "13",
+          "bp": "18.5",
           "isUs": false
         },
         {
           "rank": 5,
           "team": "HWP Haarlem 5",
-          "mp": "2",
-          "bp": "11.5",
+          "mp": "4",
+          "bp": "16.5",
           "isUs": false
         },
         {
           "rank": 6,
-          "team": "Kasteel Lekstroom 2",
-          "mp": "1",
-          "bp": "9.5",
+          "team": "Sliedrecht 4",
+          "mp": "3",
+          "bp": "13.5",
           "isUs": false
         },
         {
           "rank": 7,
-          "team": "Sliedrecht 4",
-          "mp": "1",
-          "bp": "8.5",
+          "team": "Kasteel Lekstroom 2",
+          "mp": "2",
+          "bp": "13.5",
           "isUs": false
         },
         {
           "rank": 8,
           "team": "Kennemer Combinatie 5",
           "mp": "0",
-          "bp": "7",
+          "bp": "10",
           "isUs": false
         }
       ]
