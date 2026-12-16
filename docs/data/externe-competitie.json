@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-15T01:26:20Z",
+  "updatedAt": "2026-12-16T02:14:30Z",
   "source": "netstand",
   "teams": [
     {
@@ -83,23 +83,23 @@
       "standings": [
         {
           "rank": 1,
+          "team": "RSC-Belgisch Park 1",
+          "mp": "8",
+          "bp": "23",
+          "isUs": false
+        },
+        {
+          "rank": 2,
           "team": "Scheve Toren 1",
           "mp": "6",
           "bp": "21",
           "isUs": true
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "Promotie 2",
           "mp": "6",
           "bp": "18.5",
-          "isUs": false
-        },
-        {
-          "rank": 3,
-          "team": "RSC-Belgisch Park 1",
-          "mp": "6",
-          "bp": "16",
           "isUs": false
         },
         {
@@ -134,7 +134,7 @@
           "rank": 8,
           "team": "Voorburg 2",
           "mp": "0",
-          "bp": "8",
+          "bp": "9",
           "isUs": false
         }
       ]
