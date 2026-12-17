@@ -1,9 +1,9 @@
 {
   "season": "2026-2027",
   "timezone": "Europe/Amsterdam",
+  "location": "Het Denksporthuis, Thorbeckelaan 82A, Pijnacker",
   "default_start": "20:00",
   "default_end": "23:00",
-  "location": "Het Denksporthuis, Thorbeckelaan 82A, Pijnacker",
   "events": [
     {
       "date": "2026-08-28",
@@ -82,13 +82,13 @@
     },
     {
       "date": "2026-12-18",
-      "label": "Rapid 3 / Kerstschaak",
+      "label": "Rapid 3",
       "kind": "rapid"
     },
     {
       "date": "2027-01-08",
-      "label": "Speeldag 12",
-      "kind": "regular"
+      "label": "Nieuwjaars/Kerstschaak (Ivm externe competitie op 18 dec) -  was Speeldag 12",
+      "kind": "rapid"
     },
     {
       "date": "2027-01-15",
