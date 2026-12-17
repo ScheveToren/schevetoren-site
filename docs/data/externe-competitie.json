@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-16T17:06:20Z",
+  "updatedAt": "2026-12-17T12:54:20Z",
   "source": "netstand",
   "teams": [
     {
@@ -97,23 +97,23 @@
         },
         {
           "rank": 3,
+          "team": "Botwinnik 2",
+          "mp": "6",
+          "bp": "19",
+          "isUs": false
+        },
+        {
+          "rank": 4,
           "team": "Promotie 2",
           "mp": "6",
           "bp": "18.5",
           "isUs": false
         },
         {
-          "rank": 4,
-          "team": "Botwinnik 2",
-          "mp": "4",
-          "bp": "14.5",
-          "isUs": false
-        },
-        {
           "rank": 5,
           "team": "DSC 3 (jeugd)",
           "mp": "4",
-          "bp": "13.5",
+          "bp": "17",
           "isUs": false
         },
         {
