@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-18T12:34:45Z",
+  "updatedAt": "2026-12-19T11:55:57Z",
   "source": "netstand",
   "teams": [
     {
@@ -181,7 +181,7 @@
           "dateIso": "2026-12-18",
           "home": "Scheve Toren 2",
           "away": "Wassenaar",
-          "score": "?",
+          "score": "1½ – 6½",
           "homeIsUs": true,
           "awayIsUs": false
         },
@@ -233,45 +233,45 @@
         },
         {
           "rank": 3,
+          "team": "Wassenaar",
+          "mp": "6",
+          "bp": "15.5",
+          "isUs": false
+        },
+        {
+          "rank": 4,
           "team": "HSV",
           "mp": "4",
           "bp": "19.5",
           "isUs": false
         },
         {
-          "rank": 4,
-          "team": "Wassenaar",
-          "mp": "4",
-          "bp": "9",
-          "isUs": false
+          "rank": 5,
+          "team": "Scheve Toren 2",
+          "mp": "2",
+          "bp": "13",
+          "isUs": true
         },
         {
-          "rank": 5,
+          "rank": 6,
           "team": "Promotie 4",
           "mp": "2",
           "bp": "13",
           "isUs": false
         },
         {
-          "rank": 6,
+          "rank": 7,
           "team": "Haeghe Ooievaar 2",
           "mp": "2",
           "bp": "12.5",
           "isUs": false
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "DSC 8",
           "mp": "2",
           "bp": "12",
           "isUs": false
-        },
-        {
-          "rank": 8,
-          "team": "Scheve Toren 2",
-          "mp": "2",
-          "bp": "11.5",
-          "isUs": true
         }
       ]
     },
