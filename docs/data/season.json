@@ -87,42 +87,42 @@
     },
     {
       "date": "2027-01-08",
-      "label": "Nieuwjaars/Kerstschaak (Ivm externe competitie op 18 dec) -  was Speeldag 12",
+      "label": "Nieuwjaars-/Kerstschaak",
       "kind": "rapid"
     },
     {
       "date": "2027-01-15",
-      "label": "Speeldag 13",
+      "label": "Speeldag 12",
       "kind": "regular"
     },
     {
       "date": "2027-01-22",
-      "label": "Speeldag 14",
+      "label": "Speeldag 13",
       "kind": "regular"
     },
     {
       "date": "2027-01-29",
-      "label": "Speeldag 15",
+      "label": "Speeldag 14",
       "kind": "regular"
     },
     {
       "date": "2027-02-05",
-      "label": "Speeldag 16",
+      "label": "Speeldag 15",
       "kind": "regular"
     },
     {
       "date": "2027-02-12",
-      "label": "Speeldag 17",
+      "label": "Speeldag 16",
       "kind": "regular"
     },
     {
       "date": "2027-02-19",
-      "label": "Speeldag 18",
+      "label": "Speeldag 17",
       "kind": "regular"
     },
     {
       "date": "2027-03-05",
-      "label": "Speeldag 19",
+      "label": "Speeldag 18",
       "kind": "regular"
     },
     {
@@ -137,57 +137,57 @@
     },
     {
       "date": "2027-04-02",
-      "label": "Speeldag 20",
+      "label": "Speeldag 19",
       "kind": "regular"
     },
     {
       "date": "2027-04-09",
-      "label": "Speeldag 21",
+      "label": "Speeldag 20",
       "kind": "regular"
     },
     {
       "date": "2027-04-16",
-      "label": "Speeldag 22",
+      "label": "Speeldag 21",
       "kind": "regular"
     },
     {
       "date": "2027-04-23",
-      "label": "Speeldag 23",
+      "label": "Speeldag 22",
       "kind": "regular"
     },
     {
       "date": "2027-05-14",
-      "label": "Speeldag 24",
+      "label": "Speeldag 23",
       "kind": "regular"
     },
     {
       "date": "2027-05-21",
-      "label": "Speeldag 25",
+      "label": "Speeldag 24",
       "kind": "regular"
     },
     {
       "date": "2027-05-28",
-      "label": "Speeldag 26",
+      "label": "Speeldag 25",
       "kind": "regular"
     },
     {
       "date": "2027-06-04",
-      "label": "Speeldag 27",
+      "label": "Speeldag 26",
       "kind": "regular"
     },
     {
       "date": "2027-06-11",
-      "label": "Speeldag 28",
+      "label": "Speeldag 27",
       "kind": "regular"
     },
     {
       "date": "2027-06-18",
-      "label": "Speeldag 29",
+      "label": "Speeldag 28",
       "kind": "regular"
     },
     {
       "date": "2027-06-25",
-      "label": "Speeldag 30",
+      "label": "Speeldag 29",
       "kind": "regular"
     }
   ]
