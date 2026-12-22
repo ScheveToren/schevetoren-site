@@ -87,8 +87,9 @@
     },
     {
       "date": "2027-01-08",
-      "label": "Nieuwjaars-/Kerstschaak",
-      "kind": "rapid"
+      "label": "Nieuwjaars-/Kerstschaak (blitz)",
+      "kind": "event",
+      "newsSlug": "nieuwjaars-kerstschaak-2027"
     },
     {
       "date": "2027-01-15",
