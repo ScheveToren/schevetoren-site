@@ -100,7 +100,8 @@
     {
       "date": "2027-01-16",
       "label": "Jeugd GP4 — De Scheve Toren (Pijnacker)",
-      "kind": "youth"
+      "kind": "youth",
+      "newsSlug": "gp4-scheve-toren"
     },
     {
       "date": "2027-02-10",
