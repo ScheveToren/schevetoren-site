@@ -3,6 +3,20 @@
 # Elke opslag is een commit op main; de GitHub Action bouwt daarna de site opnieuw.
 # Zie: docs/BESTUUR-CMS.md en de plan-notitie in .cursor/plans/.
 
+settings:
+  commit:
+    # Alleen de naam van de redacteur in het commitbericht vastleggen.
+    # Geen identity: user — dat zet het e-mailadres van de redacteur als
+    # committer in de (openbare) GitHub-historie. Met identity: app blijft
+    # de commit van de Pages CMS-app (of van het GitHub-account van een
+    # manager), maar staat de naam wel in het bericht.
+    identity: app
+    templates:
+      create: 'Create {path} (via Pages CMS by {userName})'
+      update: 'Update {path} (via Pages CMS by {userName})'
+      delete: 'Delete {path} (via Pages CMS by {userName})'
+      rename: 'Rename {oldPath} to {newPath} (via Pages CMS by {userName})'
+
 media:
   # De eerste bibliotheek is de standaard voor afbeeldings- en bestandsvelden in nieuws.
   - name: nieuws-media
