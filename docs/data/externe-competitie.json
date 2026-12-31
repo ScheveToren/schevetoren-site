@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-30T14:10:44Z",
+  "updatedAt": "2026-12-31T14:23:54Z",
   "source": "netstand",
   "teams": [
     {
@@ -71,8 +71,8 @@
         },
         {
           "round": "Ronde 7",
-          "date": "06-06-2066",
-          "dateIso": "2066-06-06",
+          "date": "28-04-2027",
+          "dateIso": "2027-04-28",
           "home": "Scheve Toren 1",
           "away": "Promotie 2",
           "score": "?",
@@ -207,8 +207,8 @@
         },
         {
           "round": "Ronde 7",
-          "date": "06-06-2066",
-          "dateIso": "2066-06-06",
+          "date": "29-04-2027",
+          "dateIso": "2027-04-29",
           "home": "Scheve Toren 2",
           "away": "Promotie 4",
           "score": "?",
