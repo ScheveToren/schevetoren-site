@@ -676,15 +676,44 @@ function parseNewsMarkdown(raw) {
   const front = match[1];
   const body = match[2].replace(/^\s+/, "");
   const fields = { draft: false };
-  front.split("\n").forEach(line => {
+  const lines = front.split("\n");
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (!line.trim() || /^[ \t]/.test(line)) continue;
     const m = /^(\w+):\s*(.*)$/.exec(line.trim());
-    if (!m) return;
+    if (!m) continue;
     const key = m[1];
     let val = m[2].trim();
-    if (val.startsWith('"') && val.endsWith('"')) val = val.slice(1, -1).replace(/\\"/g, '"');
+    if (val.startsWith(">") || val.startsWith("|")) {
+      // YAML block scalar (bv. Pages CMS schrijft een lang excerpt als `>-`
+      // met ingepropte vervolgregels). Zonder dit werd de excerpt letterlijk
+      // ">-" in het beheerformulier getoond en bij publiceren overschreven.
+      const style = val.charAt(0);
+      const block = [];
+      while (i + 1 < lines.length) {
+        const nxt = lines[i + 1];
+        if (!nxt.trim()) { block.push(""); i++; }
+        else if (/^[ \t]/.test(nxt)) { block.push(nxt.trim()); i++; }
+        else break;
+      }
+      if (style === ">") {
+        let folded = "";
+        block.forEach(bl => {
+          if (bl === "") folded += "\n";
+          else {
+            if (folded && !folded.endsWith("\n")) folded += " ";
+            folded += bl;
+          }
+        });
+        val = folded.replace(/\n+$/, "");
+      } else {
+        val = block.join("\n").replace(/\n+$/, "");
+      }
+    } else if (val.startsWith('"') && val.endsWith('"') && val.length >= 2) val = val.slice(1, -1).replace(/\\"/g, '"');
+    else if (val.startsWith("'") && val.endsWith("'") && val.length >= 2) val = val.slice(1, -1).replace(/''/g, "'");
     if (key === "draft") fields.draft = val === "true";
     else fields[key] = val;
-  });
+  }
   return { ok: true, fields, body: body.replace(/\s+$/, "") };
 }
 

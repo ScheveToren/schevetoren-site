@@ -39,20 +39,63 @@ def parse_frontmatter(text):
     if len(parts) < 3:
         return {}, text
     meta = {}
-    for line in parts[1].strip().splitlines():
-        if ":" in line:
-            key, value = line.split(":", 1)
-            key = key.strip()
-            value = value.strip().strip('"')
-            if key == "pdfs":
-                try:
-                    parsed = json.loads(value)
-                    if isinstance(parsed, list):
-                        meta[key] = [str(p).strip() for p in parsed if str(p).strip()]
-                        continue
-                except json.JSONDecodeError:
-                    pass
+    lines = parts[1].splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        i += 1
+        if not line.strip() or line[:1] in (" ", "\t") or ":" not in line:
+            continue
+        key, value = line.split(":", 1)
+        key = key.strip()
+        value = value.strip()
+        if value[:1] in (">", "|"):
+            # YAML block scalar (bv. Pages CMS schrijft een lang excerpt als
+            # `>-` met ingepropte vervolgregels). Zonder dit werd de excerpt
+            # letterlijk ">-" in het overzicht getoond.
+            style = value[0]
+            chomp = value[1:2]
+            block = []
+            while i < len(lines):
+                nxt = lines[i]
+                if not nxt.strip():
+                    block.append("")
+                    i += 1
+                elif nxt[:1] in (" ", "\t"):
+                    block.append(nxt.strip())
+                    i += 1
+                else:
+                    break
+            if style == ">":
+                # Folded: regels met spaties aan elkaar, lege regel = newline.
+                folded = ""
+                for bl in block:
+                    if bl == "":
+                        folded += "\n"
+                    else:
+                        if folded and not folded.endswith("\n"):
+                            folded += " "
+                        folded += bl
+                value = folded
+            else:
+                value = "\n".join(block)
+            if chomp != "+":
+                value = value.rstrip("\n")
             meta[key] = value
+            continue
+        if len(value) >= 2 and value.startswith('"') and value.endswith('"'):
+            value = value[1:-1].replace('\\"', '"')
+        elif len(value) >= 2 and value.startswith("'") and value.endswith("'"):
+            value = value[1:-1].replace("''", "'")
+        if key == "pdfs":
+            try:
+                parsed = json.loads(value)
+                if isinstance(parsed, list):
+                    meta[key] = [str(p).strip() for p in parsed if str(p).strip()]
+                    continue
+            except json.JSONDecodeError:
+                pass
+        meta[key] = value
     return meta, parts[2].lstrip("\n")
 
 
